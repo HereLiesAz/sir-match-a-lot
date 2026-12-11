@@ -160,6 +160,8 @@ ksp {
 }
 
 dependencies {
+    implementation("com.github.HereLiesAz.AzNavRail:aznavrail-updates-compat:7052fedf07d3235b74c4848ab5284031393c6d5b")
+    implementation("com.github.HereLiesAz.AzNavRail:aznavrail-updates-play-compat:7052fedf07d3235b74c4848ab5284031393c6d5b")
     // dsp/, domain/, gesture/, sync/, session/, and the pure DSP half of
     // audio/ (everything except AudioOutput/AudioDecoder, which are
     // AudioTrack/MediaCodec-only) live in :shared now — see its build file
