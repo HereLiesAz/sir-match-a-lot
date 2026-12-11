@@ -1,5 +1,8 @@
 package com.hereliesaz.sirmatchalot
 
+import com.hereliesaz.aznavrail.updates.AzUpdateChecker
+import com.hereliesaz.aznavrail.updates.play.AzPlayUpdates
+
 import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Build
@@ -27,6 +30,8 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // Nonblocking update discovery follows this APK's installation channel.
+        AzUpdateChecker.check(this, "HereLiesAz/sir-match-a-lot", playSource = AzPlayUpdates)
         enableEdgeToEdge()
 
         // Check and request permissions
