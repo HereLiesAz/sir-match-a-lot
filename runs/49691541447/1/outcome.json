@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/sir-match-a-lot",
+  "repository_id": "1308046744",
+  "workflow_path": ".github/workflows/android-play-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "49691541447",
+  "attempt": "1",
+  "created_at": "2026-12-16T01:18:29Z",
+  "conclusion": "success",
+  "target_sha": "5569b577134b01f9f358f3d8a09c99f57959520e",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 178998,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 178998,
+        "sha": "28141e229d5441ed7e9eb4896c2d0d53205fb992"
+      }
+    ]
+  }
+}
