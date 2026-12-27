@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/sir-match-a-lot",
+  "repository_id": "1308046744",
+  "workflow_path": ".github/workflows/desktop-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "51600408037",
+  "attempt": "2",
+  "created_at": "2026-12-27T05:45:50Z",
+  "conclusion": "success",
+  "target_sha": "59fe20f8e123a27f2461a7fe4af3330e3797d22c",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 88611,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 88611,
+        "sha": "3b8b69a1282bfd064d890c630f8e4247abe1458e"
+      }
+    ]
+  }
+}
