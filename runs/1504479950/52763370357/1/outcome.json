@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/sir-match-a-lot",
+  "repository_id": "1308046744",
+  "workflow_path": ".github/workflows/android-github-release.yml",
+  "execution_repository": "Azcamehere/workflows-overflow",
+  "run_id": "52763370357",
+  "attempt": "1",
+  "created_at": "2026-12-30T13:49:21Z",
+  "conclusion": "success",
+  "target_sha": "4bb682de9a47d9313a35bb58e6d91161f3602fa8",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 141728,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 141728,
+        "sha": "ec60b0c5ba6f72a91788f0d60db52109d59f67d0"
+      }
+    ]
+  }
+}
